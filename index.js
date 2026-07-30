@@ -1,6 +1,8 @@
 require("dotenv").config();
 
 const { Client } = require("discord.js-selfbot-v13");
+const { keepAlive } = require("./keep_alive");
+keepAlive();
 
 const TOKEN = process.env.TOKEN;
 const TARGET_CHANNEL = "1336318353878286336";
